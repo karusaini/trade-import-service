@@ -19,7 +19,7 @@ Setup Instructions:
 
 1. Clone the repository
 
-git clone <your-repo-url>
+git clone https://github.com/karusaini/trade-import-service.git
 cd trade-import-service
 
 2. Install dependencies
